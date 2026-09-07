@@ -25,7 +25,7 @@ open class GitQuerySyncTask @Inject constructor(
 ) : DefaultTask() {
 
     /**
-     * The relative (to projectDir) path to a yaml file that describe a set of files to fetch/sync from a given
+     * The relative (to projectDir) path to a yaml file that describes a set of files to fetch/sync from a given
      * repository.
      */
     @Input
@@ -54,7 +54,7 @@ open class GitQuerySyncTask @Inject constructor(
     @Input
     val cleanOutput: Boolean = syncExtension.cleanOutput
 
-    /** An boolean to enable showing the underlying commands and their outputs in the console. (default: false) */
+    /** A boolean to enable showing the underlying commands and their outputs in the console. (default: false) */
     @Input
     val verbose: Boolean = syncExtension.verbose
 

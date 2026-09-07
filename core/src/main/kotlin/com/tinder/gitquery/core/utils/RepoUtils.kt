@@ -21,7 +21,7 @@ internal fun prepareRepo(remote: String, branch: String, repoDir: String, verbos
 
     // If repo directory already exists, it means we have already cloned the remote repo
     if (repoExists) {
-        // Since we have th repo already, fetch the right branch from origin and checkout the branch
+        // Since we have the repo already, fetch the right branch from origin and checkout the branch
         // In cases where the branch changes, `git checkout $branch` will fail silently, prompting
         // us to do a clean single branch clone of the repository.
         exitCode = sh(

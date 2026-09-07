@@ -32,7 +32,7 @@ open class GitQueryInitTask @Inject constructor(
 
     /*
      * If true (default), when --init-config is used, the files attribute
-     * in the resulted saved config file will be a flat map of filename to sha values.
+     * in the resulting saved config file will be a flat map of filename to sha values.
      * If false, it will be a tree of directories as parent nodes and files as leaf nodes.
      */
     @Input

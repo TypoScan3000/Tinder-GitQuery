@@ -28,11 +28,11 @@ class GitQueryCli : CliktCommand() {
     }
 
     private val configFile: String by option(
-        help = """A yaml file that describe a set of files to query and sync from a given repository.
+        help = """A yaml file that describes a set of files to query and sync from a given repository.
                 |default: $DEFAULT_CONFIG_FILENAME""".trimMargin()
     ).default(DEFAULT_CONFIG_FILENAME)
 
-    // Override attributes. The following attributes override the same value in config is they are defined.
+    // Override attributes. The following attributes override the same value in config if they are defined.
     private val remote: String by option(
         help = """Remote Git repo url.
                 |If provided, this will override any value specified for [remote] in the [configFile].
@@ -86,7 +86,7 @@ class GitQueryCli : CliktCommand() {
 
     private val flatFiles: Boolean by option(
         help = """When --generate-globs is used, this option helps choose if the files in
-                |the generated config file should be in a flat map or a nest map.
+                |the generated config file should be in a flat map or a nested map.
                 |default: $DEFAULT_FLAT_FILES""".trimMargin()
     ).flag(default = DEFAULT_FLAT_FILES)
 

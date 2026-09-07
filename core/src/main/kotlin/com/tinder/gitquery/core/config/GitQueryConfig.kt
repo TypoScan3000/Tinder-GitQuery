@@ -47,7 +47,7 @@ data class GitQueryConfig(
     var branch: String = DEFAULT_BRANCH,
 
     /**
-     * Specify a nested map of directories to files and file to revisions (or commit alias) included file
+     * Specify a nested map of directories to files and files to revisions (or commit alias) included files
      * that we want to query and sync. The structure of [files] matches the directory structure of the
      * remote repo. A key whose value is a nested map is considered a directory.
      */
@@ -71,7 +71,7 @@ data class GitQueryConfig(
     /**
      * Save the config to a file.
      *
-     * @param filename to path to save to.
+     * @param filename the path to save to.
      */
     fun save(filename: String) {
         val writer = FileWriter(filename)

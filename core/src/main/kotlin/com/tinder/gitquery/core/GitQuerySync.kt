@@ -21,7 +21,7 @@ object GitQuerySync {
     /**
      * Sync all files
      *
-     * @param config a yaml file that describe a set of files to fetch/sync from a given repository
+     * @param config a yaml file that describes a set of files to fetch/sync from a given repository
      * @param verbose if true, it will print its operations to standard out.
      */
     fun sync(

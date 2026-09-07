@@ -11,11 +11,11 @@ An alternative approach for defining dependencies in a build project vs importin
 
 #### Use cases:
 It is sometimes preferable to query individual files in a remote repo when:
- - we only need a few files from large remote monorepo.
+ - we only need a few files from a large remote monorepo.
  - we need granular versioning for each dependency file.
  - it is hard to globally version the files in the remote repo, or it would require many artifacts to be published.
  - we want to combine the source files of an artifact into our module.
- - we want to avoid version conflicts as possible when including pre-build artifacts.
+ - we want to avoid version conflicts as possible when including pre-built artifacts.
 
 #### Sample gitquery.yml
 
@@ -36,7 +36,7 @@ commits:
 # The structure of [files] matches the directory structure of the remote repo. A key whose value is a
 # nested map is considered a directory.
 files:
-  # A file at the root fo the remote repo.
+  # A file at the root of the remote repo.
   README.md: latest
   # A directory at the root of the remote repo.
   definitions:
@@ -195,7 +195,7 @@ Usage: git-query-cli [OPTIONS]
 
 Options:
   --version             Show the version and exit
-  --config-file TEXT    A yaml file that describe a set of files to query and
+  --config-file TEXT    A yaml file that describes a set of files to query and
                         sync from a given repository. default: gitquery.yml
   --remote TEXT         Remote Git repo url. If provided, this will override
                         any value specified for [remote] in the [configFile].
@@ -232,7 +232,7 @@ Options:
                         config's [files] map.
   --flat-files          When --generate-globs is used, this option helps
                         choose if the files in the generated config file
-                        should be in a flat map or a nest map. default: false
+                        should be in a flat map or a nested map. default: false
   --revision TEXT       A revision to use when --init-config is used, if not
                         provided the revision of latest [branch] is used
   --verbose             Show the underlying commands and their outputs in the
@@ -243,7 +243,7 @@ Options:
 #### Example Use Case - Code Generation
 We have a tech stack with many mobile/web apps and services with many developers actively working on them. We want to avoid duplicating and handwriting our models and service interfaces, so we decide to store definitions of models and service interfaces in a central idl repo.
 
-We can choose to build a single artifact for each language that we support in our tech stack or even build many of them. However, since each of our apps or services just needs a couple of files from the idl repo. We can avoid including unneccesary files, in pre-built artifacts, by using GitQuery to pull and sync the idl files that we want. This allows them to be staged for our build. From there we can use our code generation tools, the sames ones we were using to generate code and build them in to an artifact, to generate code from the idl definitions that we care about and use the generated code in our project as any other source code.
+We can choose to build a single artifact for each language that we support in our tech stack or even build many of them. However, since each of our apps or services just needs a couple of files from the idl repo. We can avoid including unnecessary files, in pre-built artifacts, by using GitQuery to pull and sync the idl files that we want. This allows them to be staged for our build. From there we can use our code generation tools, the same ones we were using to generate code and build them in to an artifact, to generate code from the idl definitions that we care about and use the generated code in our project as any other source code.
 
 License
 ---

@@ -5,7 +5,7 @@
 package com.tinder.gitquery.core.config
 
 /**
- * A model fof the schema attribute of the config file.
+ * A model for the schema attribute of the config file.
  */
 data class GitQueryConfigSchema(
     var version: String = "1"

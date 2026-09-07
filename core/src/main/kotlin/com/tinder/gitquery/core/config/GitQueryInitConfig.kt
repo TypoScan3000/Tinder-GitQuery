@@ -10,7 +10,7 @@ package com.tinder.gitquery.core.config
 data class GitQueryInitConfig(
     /*
     If true [default], when --init-config is used, the files attribute
-    in the resulted saved config file will be a flat map of filename to revision values.
+    in the resulting saved config file will be a flat map of filename to revision values.
     If false, it will be a tree of directories as parent nodes and files as leaf nodes.
     */
     var flatFiles: Boolean = DEFAULT_FLAT_FILES,
